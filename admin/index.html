@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="root" content="../"><title>Site editor</title>
+<link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="admin.css"></head><body data-tab="edit">
+<header id="bar"><b>Site editor</b><span id="state" role="status"></span><div class="sp"></div>
+<button id="undo" class="b" disabled>Undo</button><button id="redo" class="b" disabled>Redo</button><button id="acct" class="b">Connect</button><button id="pub" class="b go">Publish</button></header>
+<div id="tabs"><button data-t="edit" aria-pressed="true">Edit</button><button data-t="view" aria-pressed="false">Preview</button></div>
+<main><nav id="side" aria-label="Parts of the site"></nav><section id="form" aria-live="off"></section>
+<section id="view"><div class="vb"><button data-d="desk" aria-pressed="true">Computer</button><button data-d="phone" aria-pressed="false">Phone</button><span id="busy"></span></div><div id="box"></div></section></main>
+<dialog id="dlg"></dialog><div id="toast" role="status"></div>
+<noscript>This page needs JavaScript.</noscript><script type="module" src="admin.js"></script></body></html>

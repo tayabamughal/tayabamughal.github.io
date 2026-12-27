@@ -1,0 +1,336 @@
+{
+ "version": 1,
+ "site": {
+  "title": "Tayyaba Razzaq, app developer",
+  "description": "Tayyaba Razzaq builds Flutter apps with Firebase or Node.js backends and AI chat and voice.",
+  "name": "Tayyaba Razzaq",
+  "url": ""
+ },
+ "theme": {
+  "preset": "navy",
+  "base": "#030a18",
+  "blue": "#2f7dff",
+  "sky": "#8fc4ff",
+  "ember": "#ff6a24"
+ },
+ "film": {
+  "on": true,
+  "name": "TAYYABA"
+ },
+ "hero": {
+  "line1": "Hello, I'm Tayyaba.",
+  "line2": "App developer.",
+  "text": "I build Flutter apps with Firebase or Node.js behind them, and add AI that people can talk to.",
+  "button": "See my apps",
+  "voiceButton": "Hear my voice",
+  "video": "media/intro.mp4",
+  "videoSmall": "media/intro-small.mp4",
+  "poster": "media/intro.webp",
+  "voice": {
+   "env": "00000000005885432000000000000007796665533321000000006419711763864644441353221200000000000001967845766754054005433223000000000000000000000",
+   "words": [
+    [
+     0.45,
+     "Hello,"
+    ],
+    [
+     1.5,
+     "I'm"
+    ],
+    [
+     1.72,
+     "Tayyaba,"
+    ],
+    [
+     2.6,
+     "a"
+    ],
+    [
+     2.72,
+     "software"
+    ],
+    [
+     3.12,
+     "engineering"
+    ],
+    [
+     3.6,
+     "student."
+    ],
+    [
+     4.55,
+     "Let"
+    ],
+    [
+     4.72,
+     "me"
+    ],
+    [
+     4.85,
+     "show"
+    ],
+    [
+     5.05,
+     "you"
+    ],
+    [
+     5.2,
+     "my"
+    ],
+    [
+     5.36,
+     "portfolio."
+    ]
+   ]
+  }
+ },
+ "order": [
+  "work",
+  "demo",
+  "about",
+  "certs"
+ ],
+ "work": {
+  "show": true,
+  "nav": "Work",
+  "title": "Apps I have built",
+  "note": "In progress: Noor, a fashion shopping app.",
+  "items": [
+   {
+    "name": "Zaiqa",
+    "sub": "AI restaurant ordering",
+    "text": "Talk or type to an AI waiter in English or Roman Urdu. It fills the cart, and the restaurant sees the order live in its own admin panel.",
+    "tech": "Flutter, Firebase, Gemini API",
+    "color": "#ff5a14",
+    "video": "media/zaiqa.mp4",
+    "poster": "media/zaiqa.webp",
+    "show": true,
+    "cards": [
+     {
+      "title": "menu dikha dy kuch mzy ka",
+      "sub": "",
+      "image": "",
+      "tone": "color"
+     },
+     {
+      "title": "BBQ Burger",
+      "sub": "Rs. 580",
+      "image": "media/bbq.webp",
+      "tone": "dark"
+     }
+    ]
+   },
+   {
+    "name": "Kharcha",
+    "sub": "Expense tracker",
+    "text": "Works offline. Log spending, set a monthly budget, and Kitty warns you before you overspend.",
+    "tech": "Flutter",
+    "color": "#12b56a",
+    "video": "media/kharcha.mp4",
+    "poster": "media/kharcha.webp",
+    "show": true,
+    "cards": [
+     {
+      "title": "Relax.",
+      "sub": "You're doing great.",
+      "image": "media/kitty.webp",
+      "tone": "dark"
+     },
+     {
+      "title": "30% used",
+      "sub": "Rs 35,000 saved",
+      "image": "",
+      "tone": "light"
+     }
+    ]
+   },
+   {
+    "name": "SkyNow",
+    "sub": "Weather",
+    "text": "Any city, hour by hour and seven days ahead. The sun, moon and clouds have moods and react when you spin them.",
+    "tech": "Flutter",
+    "color": "#2f7dff",
+    "video": "media/skynow.mp4",
+    "poster": "media/skynow.webp",
+    "show": true,
+    "cards": [
+     {
+      "title": "28°",
+      "sub": "Sunny",
+      "image": "media/sun.webp",
+      "tone": "color"
+     },
+     {
+      "title": "Give me a spin!",
+      "sub": "",
+      "image": "",
+      "tone": "light"
+     }
+    ]
+   },
+   {
+    "name": "Digital card",
+    "sub": "QR business card",
+    "text": "One scan opens all your links. Pick a theme, flip the card for its QR code, and share it anywhere.",
+    "tech": "Flutter, Firebase",
+    "color": "#12a8d8",
+    "video": "media/card.mp4",
+    "poster": "media/card.webp",
+    "show": true,
+    "cards": [
+     {
+      "title": "Your card.",
+      "sub": "Your identity.",
+      "image": "",
+      "tone": "color"
+     },
+     {
+      "title": "One scan",
+      "sub": "opens every link",
+      "image": "",
+      "tone": "light"
+     }
+    ]
+   }
+  ]
+ },
+ "services": {
+  "show": true,
+  "nav": "Services",
+  "title": "What goes into your app",
+  "items": [
+   {
+    "title": "App design",
+    "text": "Screens planned and drawn first, so you can see the whole app before any code is written.",
+    "layer": "design",
+    "show": true
+   },
+   {
+    "title": "Flutter app",
+    "text": "The app itself, built in Flutter from one codebase, with light and dark themes.",
+    "layer": "app",
+    "show": true
+   },
+   {
+    "title": "AI chat and voice",
+    "text": "People ask in their own words, the app understands and acts. In Zaiqa it takes a full food order.",
+    "layer": "ai",
+    "show": true
+   },
+   {
+    "title": "Backend and admin panel",
+    "text": "Sign in, live data and a panel to run it all, on Firebase, or Node.js with MySQL or MongoDB.",
+    "layer": "data",
+    "show": true
+   }
+  ]
+ },
+ "demo": {
+  "show": true,
+  "nav": "",
+  "title": "Order dinner in your own words",
+  "text": "Zaiqa understands English and Roman Urdu. Pick a sentence or write your own, and watch it become a kitchen ticket.",
+  "examples": [
+   "Do BBQ burger, onion na dalna",
+   "One beef nihari, extra spicy",
+   "Bill bata do"
+  ],
+  "small": "This page runs a small offline copy with three dishes at the app's real prices. The full app uses Gemini and takes voice."
+ },
+ "about": {
+  "show": true,
+  "nav": "About",
+  "title": "About me",
+  "text": "I am a Software Engineering student who learns by finishing apps. I have studied UI/UX design and project management, and now I am learning to build AI agents.",
+  "tools": [
+   "Flutter",
+   "Firebase",
+   "Dart",
+   "Node.js",
+   "MongoDB",
+   "MySQL",
+   "JavaScript",
+   "Java",
+   "C++",
+   "HTML",
+   "CSS",
+   "Gemini API"
+  ],
+  "study": {
+   "show": true,
+   "title": "BS Software Engineering",
+   "line": "University of Gujrat, 2023 to 2027",
+   "done": 7,
+   "total": 8,
+   "unit": "semester"
+  },
+  "stat": {
+   "show": true,
+   "value": "18K",
+   "title": "Subscribers",
+   "line": "on a YouTube channel I grew"
+  }
+ },
+ "certs": {
+  "show": true,
+  "nav": "",
+  "title": "Certificates",
+  "more": "Also completed on Coursera: UI/UX Design, 7 courses, and Social Media, 4 certificates.",
+  "items": [
+   {
+    "title": "Google Project Management",
+    "line": "Professional Certificate, 7 courses, 2026",
+    "image": "media/cert-google.webp",
+    "link": "https://coursera.org/verify/professional-cert/M1HQF16O9MH0",
+    "show": true
+   },
+   {
+    "title": "HTML, CSS and JavaScript",
+    "line": "Johns Hopkins University, 2025",
+    "image": "media/cert-jhu.webp",
+    "link": "https://coursera.org/verify/1KN0NWU0M94V",
+    "show": true
+   },
+   {
+    "title": "LinkedIn Skills Workshop",
+    "line": "Smile of Tomorrow, participation",
+    "image": "media/cert-linkedin.webp",
+    "link": "",
+    "show": true
+   }
+  ]
+ },
+ "sections": [],
+ "contact": {
+  "nav": "Contact",
+  "title": "Have an app in mind?",
+  "text": "I am open to internships, remote work and freelance projects, in Pakistan or abroad.",
+  "email": "tayyabamughal861@gmail.com",
+  "showEmail": true,
+  "links": [
+   {
+    "label": "Message me on LinkedIn",
+    "url": "https://www.linkedin.com/in/tayyaba-razzaq-418890303/",
+    "show": true
+   },
+   {
+    "label": "Fiverr",
+    "url": "https://www.fiverr.com/tayabarazaq_dev",
+    "show": true
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/tayabamughal",
+    "show": true
+   }
+  ],
+  "qr": {
+   "show": true,
+   "url": "https://www.linkedin.com/in/tayyaba-razzaq-418890303/",
+   "title": "Scan to message me",
+   "line": "Opens my LinkedIn",
+   "n": 33,
+   "bits": "111111100101000011111101001111111100000100100000101000100101000001101110101101001110011110001011101101110101011100100110001001011101101110101110001110110011101011101100000101101000001101100101000001111111101010101010101010101111111000000001001101010010110000000000101111100011011011000010101111100011100000010111011110001001101101100010101001111111000100101010110110000011000110011111101001011110101011101100001010011001010011000010110011111010101110011111000111010010110001110111000010011000010101001010101000100000100011101100111011111001011101000011110110001110111011001001000111001111101101010111100011001100101100001110110100011011010010010000101001111110010111100011100000111000110111001110111010111011111010011101000101100110100010100000001000010111110101110011111111010010110111100110101011100101001001100010111110010000000001110100011111001100010111111111100001110111000101101010110100000101000101101101111100011110101110101000010010001000111111001101110101011110101110111010011011101110101101100111000111111101100100000100000111100000111000011100111111101011000101000011110101010"
+  }
+ }
+}
