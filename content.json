@@ -4,7 +4,7 @@
   "title": "Tayyaba Razzaq, app developer",
   "description": "Tayyaba Razzaq builds Flutter apps with Firebase or Node.js backends and AI chat and voice.",
   "name": "Tayyaba Razzaq",
-  "url": ""
+  "url": "https://tayabamughal.github.io/"
  },
  "theme": {
   "preset": "navy",
@@ -20,7 +20,7 @@
  "hero": {
   "line1": "Hello, I'm Tayyaba.",
   "line2": "App developer.",
-  "text": "I build Flutter apps with Firebase or Node.js behind them, and add AI that people can talk to.",
+  "text": "",
   "button": "See my apps",
   "voiceButton": "Hear my voice",
   "video": "media/intro.mp4",
@@ -30,56 +30,44 @@
    "env": "00000000005885432000000000000007796665533321000000006419711763864644441353221200000000000001967845766754054005433223000000000000000000000",
    "words": [
     [
-     0.45,
-     "Hello,"
-    ],
-    [
-     1.5,
-     "I'm"
-    ],
-    [
-     1.72,
-     "Tayyaba,"
-    ],
-    [
-     2.6,
+     0.5,
      "a"
     ],
     [
-     2.72,
+     0.6,
      "software"
     ],
     [
-     3.12,
+     1.75,
      "engineering"
     ],
     [
-     3.6,
+     2.8,
      "student."
     ],
     [
-     4.55,
+     3.35,
      "Let"
     ],
     [
-     4.72,
+     3.6,
      "me"
     ],
     [
-     4.85,
+     3.75,
      "show"
     ],
     [
-     5.05,
+     4.75,
      "you"
     ],
     [
-     5.2,
+     5,
      "my"
     ],
     [
-     5.36,
-     "portfolio."
+     5.15,
+     "portfolio"
     ]
    ]
   }
@@ -241,7 +229,7 @@
   "show": true,
   "nav": "About",
   "title": "About me",
-  "text": "I am a Software Engineering student who learns by finishing apps. I have studied UI/UX design and project management, and now I am learning to build AI agents.",
+  "text": "I am a Full Stack App Developer and Software Engineering student. I build Flutter apps with Firebase or Node.js, MySQL or MongoDB, and add AI where the product needs it. I learn by finishing apps, have studied UI/UX design and project management, and am now learning to build AI agents.",
   "tools": [
    "Flutter",
    "Firebase",
@@ -268,7 +256,7 @@
    "show": true,
    "value": "18K",
    "title": "Subscribers",
-   "line": "on a YouTube channel I grew"
+   "line": "on a YouTube channel tayba_talestv I grew"
   }
  },
  "certs": {
@@ -332,5 +320,6 @@
    "n": 33,
    "bits": "111111100101000011111101001111111100000100100000101000100101000001101110101101001110011110001011101101110101011100100110001001011101101110101110001110110011101011101100000101101000001101100101000001111111101010101010101010101111111000000001001101010010110000000000101111100011011011000010101111100011100000010111011110001001101101100010101001111111000100101010110110000011000110011111101001011110101011101100001010011001010011000010110011111010101110011111000111010010110001110111000010011000010101001010101000100000100011101100111011111001011101000011110110001110111011001001000111001111101101010111100011001100101100001110110100011011010010010000101001111110010111100011100000111000110111001110111010111011111010011101000101100110100010100000001000010111110101110011111111010010110111100110101011100101001001100010111110010000000001110100011111001100010111111111100001110111000101101010110100000101000101101101111100011110101110101000010010001000111111001101110101011110101110111010011011101110101101100111000111111101100100000100000111100000111000011100111111101011000101000011110101010"
   }
- }
+ },
+ "rev": 1798365695123
 }
